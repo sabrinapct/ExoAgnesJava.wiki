@@ -15,13 +15,12 @@ En fonction de l’emplacement de sa déclaration une variable appartiendra à u
 
 ## Nom des variables
 
-**Commence obligatoirement par une lettre**
-Il peut étre constitué de lettres, de chiffres ou de caractères soulignés(_).
-Avoir beaucoup de caractere par de limite de taille 
-Fragile a la casse pas min+MAJ
-Pas de mot clé réservé
-Par convention les noms de variable sont n lettres minuscules sauf
-la première lettre de chaque mot (exempleDePlusieurs).**
+**Commence obligatoirement par une lettre
+  - Il peut étre constitué de lettres, de chiffres ou de caractères soulignés(_).
+  - Avoir beaucoup de caractere par de limite de taille 
+  - Fragile a la casse pas min+MAJ
+  - Pas de mot clé réservé
+  - Par convention les noms de variable sont des lettres minuscules sauf la première lettre de chaque mot (exempleDePlusieurs).**
 
 ## Deux catégories de types de variables:
 
