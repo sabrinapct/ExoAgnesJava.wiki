@@ -16,22 +16,22 @@ En fonction de l’emplacement de sa déclaration une variable appartiendra à u
 ## Nom des variables
 
 **Commence obligatoirement par une lettre**
-**Il peut étre constitué de lettres, de chiffres ou de caractères soulignés(_). **
-**Avoir beaucoup de caractere par de limite de taille**
-** Fragile a la casse pas min+MAJ**
-** Pas de mot clé réservé**
-** Par convention les noms de variable sont n lettres minuscules sauf
+**Il peut étre constitué de lettres, de chiffres ou de caractères soulignés(_).**
+**Avoir beaucoup de caractere par de limite de taille **
+**Fragile a la casse pas min+MAJ**
+**Pas de mot clé réservé**
+**Par convention les noms de variable sont n lettres minuscules sauf
 la première lettre de chaque mot (exempleDePlusieurs).**
 
-##Deux catégories de types de variables:
+## Deux catégories de types de variables:
 
 • Les types valeur : la variable contient réellement les informations.
 
 • Les types référence : la variable contient l’adresse mémoire où se trouvent les
 informations.
 
-** Le langage Java dispose de sept types de base qui peuvent être classés en trois
-catégories.**
+**Le langage Java dispose de sept types de base qui peuvent être classés en trois**
+**catégories.**
 
 ### Les types numériques entiers : int
 ### Les types décimaux : Double float
