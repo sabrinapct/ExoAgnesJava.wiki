@@ -5,7 +5,7 @@ Les  variables permettent de mémoriser pendant l'exécution de l'application di
 En fonction de l’emplacement de sa déclaration une variable appartiendra à une des catégories suivantes :
 
 • Déclarée à **l’intérieur d’une classe** la variable est **une variable d’instance**. Elle n’existera que si une instance de la classe est disponible. 
-**Chaque instance de classe aura son propre exemplaire ** de la variable.
+**Chaque instance de classe aura son propre exemplaire** de la variable.
 
 • Déclarée avec le mot clé **static à l’intérieur d’une classe la variable est une variable de classe**. Elle est **accessible directement par le nom** de la classe et n’existe qu’en **un seul exemplaire. **
 
