@@ -11,3 +11,30 @@ En fonction de l’emplacement de sa déclaration une variable appartiendra à u
 • Déclarée **à l’intérieur d’une fonction la variable est une variable locale**. Elle n’existe que pendant l’exécution de la fonction et n’est **accessible que par le code** de celle-ci.
 
 • ** Les paramètres des fonctions** peuvent être considérés comme des **variables locales**. **La seule différence réside dans l’initialisation** de la variable qui est effectuée lors de l’appel de la fonction.
+
+## Nom des variables
+
+**Commence obligatoirement par une lettre**
+**Il peut étre constitué de lettres, de chiffres ou de caractères soulignés(_). **
+**Avoir beaucoup de caractere par de limite de taille**
+** Fragile a la casse pas min+MAJ**
+**Pas de mot clé réservé**
+**Par convention les noms de variable sont n lettres minuscules sauf
+la première lettre de chaque mot (exempleDePlusieurs).**
+
+##Deux catégories de types de variables:
+
+• Les types valeur : la variable contient réellement les informations.
+
+• Les types référence : la variable contient l’adresse mémoire où se trouvent les
+informations.
+
+**Le langage Java dispose de sept types de base qui peuvent être classés en trois
+catégories.**
+
+###Les types numériques entiers : int
+###Les types décimaux : Double float
+###Le type caractère : char
+###Le type boolean: true /false
+
+
